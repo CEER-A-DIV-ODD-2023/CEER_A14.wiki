@@ -19,4 +19,45 @@ By developing a mini windmill power generation system, we aim to harness the pow
 |13|DO YOU NEED ANY EXTRA BLADES?|1 BLADE|YES| | |
 |14|IS IT PORTABLE?|YES,IT IS PORTABLE| |YES| |
 |15|DOES IT PRODUCE NOISE WHEN MACHINE WORKING?|NO| |YES| | 
+
+# PROBLEM DEFINITON 1.1
+The mini windmill power generation is(objective) available in white and silver colour, it is portable and the windmill is made up of steel and and plastic CONSTRAINTS are its size is 2*2*2ft and its net weight is 10kg it also produces the power of 1 windmill is 2-3 megawatts the FUNCTIONS it is designed with some special features like when it is on it will blink blue colour indicator.
+
+## BASIC SURVEY AND REQUIREMENTS
+|SL.NO.|OBSERVATION FROM SURVEY|REQUIREMENTS|
+|------|-----------------------|------------|
+|01|Weight of the mini windmill|10kg it should be easy to transform from one place to other|
+|02|Cost|Mini windmill should be built within the budget|
+|03|Material to be used| Material should be light weight and made up of steel or plastic| 
+
+# IDENTIFYING CLIENTS OBJECTIVES
+|SL.NO.|OBJECTIVES|
+|------|----------|
+|01|The blade should be in circular cylindrical shape|
+|02|The colour of mini windmill is white and sliver|
+|03|It should be made up of steel or plastic|
+
+# IDENTIFY CONSTRAINTS
+|SL.NO.|CONSTRAINTS|
+|------|-----------|
+|01|Cost of the mini windmill should be upto Rs.3000|
+|02|Dimensions 2*2*2ft|
+|03|It should be made up of 3 blades|
+|04|The weight of the mini windmill should be less than or equal to 10kg|
+|05|The capacity of the mini wind mill is 3-4MW|
+
+# ESTABLISH FUNCTIONS 
+|SL.NO.|FUNCTIONS|
+|------|---------|
+|01|Portable|
+|02|When it is on it will blink blue indicator|
+|03|It will produce 2-3 mega volt|
+|04|Between 10 to 20 revolution per minute|
+|05|About 20 years a mini wind mill work|
+|06|It wont produce noise when mini windmill is working|
+
+# PROBLEM DEFINITION 1.2
+Design a mini windmill power generation which is portable. The mini windmill is having capacity of 3-4MW.
+The mini windmill will produce 2-3 megavolt. It will be light weight because to transform one place to other place.
+And dimensions of less than 2 cubic feet. The mini windmill should be built in less than RS.3000 budget, with 20 years of warranty. 
  
