@@ -44,17 +44,18 @@ The mini windmill power generation is(objective) available in white and silver c
 |02|Dimensions 2*2*2ft|
 |03|It should be made up of 3 blades|
 |04|The weight of the mini windmill should be less than or equal to 10kg|
-|05|The capacity of the mini wind mill is 3-4MW|
+|05|The capacity of the mini wind mill is 3-4 MEGA VOLT|
+|06|Between 10 to 20 revolution per minute|
 
 # ESTABLISH FUNCTIONS 
 |SL.NO.|FUNCTIONS|
 |------|---------|
 |01|Portable|
-|02|When it is on it will blink blue indicator|
-|03|It will produce 2-3 mega volt|
-|04|Between 10 to 20 revolution per minute|
-|05|About 20 years a mini wind mill work|
-|06|It wont produce noise when mini windmill is working|
+|02||
+|03||
+|04||
+|05||
+|06||
 
 # PROBLEM DEFINITION 1.2
 Design a mini windmill power generation which is portable. The mini windmill is having capacity of 3-4MW.
