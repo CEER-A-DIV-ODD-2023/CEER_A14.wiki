@@ -50,12 +50,12 @@ The mini windmill power generation is(objective) available in white and silver c
 # ESTABLISH FUNCTIONS 
 |SL.NO.|FUNCTIONS|
 |------|---------|
-|01|Portable|
-|02||
-|03||
-|04||
-|05||
-|06||
+|01|Harvesting wind energy|
+|02|Energy conversion|
+|03|power generation|
+|04|It works automatic|
+|05|Low cost power solution|
+|06|Environmental sustainability|
 
 # PROBLEM DEFINITION 1.2
 Design a mini windmill power generation which is portable. The mini windmill is having capacity of 3-4MW.
