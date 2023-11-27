@@ -19,7 +19,7 @@ The objective of our mini windmill power generation project is to design, build,
 |13|DO YOU NEED ANY EXTRA BLADES?|1 BLADE|YES| | |
 |14|IS IT PORTABLE?|YES,IT IS PORTABLE| |YES| |
 |15|DOES IT PRODUCE NOISE WHEN MACHINE WORKING?|NO| |YES| | 
-|16|Does the mini wind mill work automatic |
+|16|Does the mini wind mill work automatic |YES| |YES| |
 # PROBLEM DEFINITON 1.1
 The mini windmill power generation is(objective) available in white and silver colour, it is portable and the windmill is made up of steel and and plastic CONSTRAINTS are its size is 2*2*2ft and its net weight is 10kg it also produces the power of 1 windmill is 2-3 megawatts the FUNCTIONS it is designed with some special features like when it is on it will blink blue colour indicator.
 
