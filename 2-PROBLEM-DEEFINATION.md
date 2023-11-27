@@ -35,8 +35,7 @@ The mini windmill power generation is(objective) available in white and silver c
 |------|----------|
 |01|The blade should be in circular cylindrical shape|
 |02|The colour of mini windmill is white and sliver|
-|03|It should be made up of steel or plastic|
-
+|03|It can be made by any material|
 # IDENTIFY CONSTRAINTS
 |SL.NO.|CONSTRAINTS|
 |------|-----------|
