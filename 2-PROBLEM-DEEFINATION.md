@@ -1,7 +1,7 @@
 # ENGINEERING DESIGN 1
 
 ## NEED STATEMENT
-By developing a mini windmill power generation system, we aim to harness the power of the wind to generate clean and sustainable electricity 
+The objective of our mini windmill power generation project is to design, build, and evaluate a compact and efficient wind energy harvesting system. By harnessing the power of the wind, our mini windmill aims to generate clean and sustainable electricity.
 |SI NO.|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |------|---------|-------|---------|--------|----------|
 |01|WHAT SHOULD BE THE BUDGET ?|UPTO 3000| | |YES|
@@ -19,7 +19,7 @@ By developing a mini windmill power generation system, we aim to harness the pow
 |13|DO YOU NEED ANY EXTRA BLADES?|1 BLADE|YES| | |
 |14|IS IT PORTABLE?|YES,IT IS PORTABLE| |YES| |
 |15|DOES IT PRODUCE NOISE WHEN MACHINE WORKING?|NO| |YES| | 
-
+|16|Does the mini wind mill work automatic |
 # PROBLEM DEFINITON 1.1
 The mini windmill power generation is(objective) available in white and silver colour, it is portable and the windmill is made up of steel and and plastic CONSTRAINTS are its size is 2*2*2ft and its net weight is 10kg it also produces the power of 1 windmill is 2-3 megawatts the FUNCTIONS it is designed with some special features like when it is on it will blink blue colour indicator.
 
