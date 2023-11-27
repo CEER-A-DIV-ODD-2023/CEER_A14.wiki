@@ -1,18 +1,23 @@
 # ENGINEERING DESIGN 2 
 
 # FUNCTION TREE
-![New Microsoft Office Word Document](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/f7d7f666-336c-4e2a-a89e-9b586909fb3f)
+![WhatsApp Image 2023-11-27 at 4 25 42 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147611373/a8ca193e-9ff5-48b5-83e7-1b55e5c7a2d9)
 
 # FUNCTION CLUSTERING
-![New Microsoft Office Word Document](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/f7d7f666-336c-4e2a-a89e-9b586909fb3f)
+![WhatsApp Image 2023-11-27 at 4 25 42 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147611373/7da600dd-d4f5-478c-a41b-4aa6d03c70be)
+
 
 # MORPHOLOGICAL CHART
 |SI NO.|SUB FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |------|-------------|-------|-------|-------|-------|
 |01|HANDLING OF BLADES|![images](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/b09ee56f-719f-4a5c-befd-e03b77faa209) BLADES |![download (1)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/3c4df95a-840f-4dd7-b221-e5119c966da7)GRIP BLADE|FLEXIBLE BLADE![tor-with-fan-blade-for-wind-mill-project-and-2-leds-aqbp-original-imagffsfygszeks8](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/ece18cc6-f86e-4826-84d7-0a96362b3fbe)|
-|02|MECHANISM| | ENERGY STORAGE![61Q3Zi2HvvS _SX569_](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/34a94862-8463-4bf2-ad11-8c302eab7e6a)| |
-|03|INDICATION|![download](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/72856c3a-0bcc-4c06-9b3f-02edf8b58fe0) LIGHTING SYSTEM|![31j41t1Y27L _SY445_SX342_QL70_FMwebp_](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/310c36dd-40b9-478f-b3d4-956211f18da5) ROTOR RPM|| 
+|02|MECHANISM|![1701059953357_page-0001](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147611373/89804f70-49f7-48b1-b073-03f5df1e058a) CHAIN MECHANISM|![1701059915805_page-0001](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147611373/3b0c42a6-3c82-4f15-99cf-3eac5eb8d78e)BELT MECHANISM |![1701059861610_page-0001](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147611373/577957a4-6098-4a7e-9d4f-20f69fc4590c)BEVEL GEAR |
+|03|INDICATION|![download](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/72856c3a-0bcc-4c06-9b3f-02edf8b58fe0) LIGHTING SYSTEM|![WhatsApp Image 2023-11-27 at 4 18 41 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147611373/a578a57d-746e-4e28-9abb-d440c3307340) WIND SENSOR| | 
 |04|SUPPLY|![1-11-462x462](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147612782/e1b8bb4a-20d1-4597-9b93-9deb53d58bd1) DC/AC|
+|05|ENERGY STORAGE|![WhatsApp Image 2023-11-27 at 4 20 38 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147611373/c9442df6-a190-4241-a4a3-1f59376f625d) LITHIUM STORAGE|![WhatsApp Image 2023-11-27 at 4 22 24 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147611373/062ca6e7-9482-4f05-9fc6-5f81cf5e18cd) ELECTRICAL BATTERY|![WhatsApp Image 2023-11-27 at 4 23 51 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A14/assets/147611373/592ee3b8-7e23-4036-9b11-bab8217666f1) ALKALINE BATTERY|
+
+
+
 
 
 
